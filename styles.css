@@ -1,0 +1,136 @@
+body {
+
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(210, 255, 245) ;
+
+
+}
+
+.interface {
+
+    padding: 10px;
+    height: 300px;
+    width: 600px ;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    background-color: white;
+    border-color: darkblue;
+    border-radius: 50px;
+    border-style: solid;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif  ;
+    
+}
+
+.text2 {
+    
+    background-color: red;
+    height: auto;
+    align-items: start;
+    display: contents;
+    align-items: center;
+    justify-content: center;
+    font-size: large;
+}
+
+
+
+.image {
+
+    padding: 10px;
+    margin: 0;
+    height: 300px;
+}
+
+.text1  {
+    
+   color: black
+    
+}
+
+.resposta {
+   
+    background-color: white;
+    border-color: darkblue;
+   
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0);
+    
+   
+    
+}
+
+ form {
+    
+   
+    justify-content: space-between;
+    align-items: normal;
+    
+    
+ }
+ 
+ label {
+
+    display: block;
+    padding: 10px;
+}
+
+.botao {
+    
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+input {
+
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #555;
+  outline: none;
+}
+
+.resposta1 {
+
+    height: 290px;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    border-color: gray;
+    border: 1px;
+    border-style: solid;
+    font-size: x-large;
+    
+}
+
+.realbotao {
+    
+  display: block;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  background-color: #4F46E5;
+  color: #ffffff;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  width: 200px;
+  border-radius: 0.5rem;
+  text-transform: uppercase;
+  height: 50px;
+
+}
+
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <title>Calculadora de IMC</title>
+</head>
+
+<body>
+    <div class="interface">
+        <div class="card">
+            
+            <h1 class="text1">Calculadora de IMC:</h1>
+    
+            <div class="text2">
+                <form>
+                    
+                    <label for="aaltura">Altura</label>
+                    <input type="text" id="aaltura" name="Altura">
+                    
+                    <label for="aaltura">Peso</label>
+                    <input type="number" id="opeso" name="Peso">
+                    
+                </form>
+                <div class="botao">
+
+                    <button  class="realbotao" onclick="calculoDeIMC()">Calcular</button>
+                </div>
+                
+            </div>
+           
+
+            
+        </div>
+        <div class="resposta1">
+            <p class="resposta" id="resp" style="color:rgb(152, 190, 247)"></p>
+        </div>
+
+        <script src="script.js"></script>
+
+
+    </div>
+    <div class="image">
+        <img src="https://pakshaolin.org/imagem/tabela_imc1.jpg" alt="tabela_peso">
+
+    </div>
+
+
+
+
+
+</body>
